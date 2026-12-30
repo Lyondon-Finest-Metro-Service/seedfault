@@ -1,0 +1,35 @@
+# .github/workflows/zurp-site.yml — copied as is from readme-kit/zurp-site.yml of Lyondon-Finest-Metro-Service/.github:
+# do not edit it, the build of the site compares it with that file and reports a difference.
+#
+# Signals the site of Lyondon-Finest-Metro-Service that this repository changed: the site reads it again (its sheet, its
+# releases, its files) and deploys itself — https://lyondon-finest-metro-service.github.io/
+name: Signal the site
+
+on:
+  release:
+    types: [published, unpublished, deleted]
+  push:
+    branches: [main]
+    paths:
+      - 'hardware/**'
+      - 'LICEN[CS]E*'
+      - '[Ll]icen[cs]e*'
+      - 'UNLICENSE*'
+      - '[Uu]nlicense*'
+      - 'COPYING*'
+      - '[Cc]opying*'
+      - 'README.md'
+      - '.github/workflows/zurp-site.yml'
+      - '.gitea/workflows/ci.yml'
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  signal:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Signal the site (zurp-catalog)
+        env:
+          GH_TOKEN: ${{ secrets.ZURP_SITE_DISPATCH }}
+        run: gh api repos/Lyondon-Finest-Metro-Service/lyondon-finest-metro-service.github.io/dispatches -f event_type=zurp-catalog
