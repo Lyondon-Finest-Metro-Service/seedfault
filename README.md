@@ -12,7 +12,7 @@
 
 <p align="center"><strong><em>Fewer teeth, more strawberries.</em></strong><br><em>Moins de dents, plus de fraises.</em></p>
 
-<p align="center"><a href="https://lyondon-finest-metro-service.github.io/">Website</a> · <a href="https://github.com/Lyondon-Finest-Metro-Service/seedfault/releases">Releases</a> · <a href="https://github.com/Lyondon-Finest-Metro-Service">GitHub organisation</a></p>
+<p align="center"><a href="https://lyondon-finest-metro-service.github.io/seedfault/">Website</a> · <a href="https://github.com/Lyondon-Finest-Metro-Service/seedfault/releases">Releases</a> · <a href="https://github.com/Lyondon-Finest-Metro-Service">GitHub organisation</a></p>
 
 <p align="center"><strong>Français</strong> · <a href="#why-seedfault"><strong>English below</strong></a></p>
 
